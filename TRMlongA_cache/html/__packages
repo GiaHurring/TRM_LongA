@@ -1,3 +1,10 @@
+base
+methods
+datasets
+utils
+grDevices
+graphics
+stats
 tidyverse
 ggplot2
 tibble
@@ -12,6 +19,7 @@ janitor
 formatR
 gganimate
 gridExtra
+grid
 ggrepel
 scales
 glue
@@ -19,6 +27,7 @@ factoextra
 geomtextpath
 sjPlot
 RColorBrewer
+ggeffects
 nzilbb.labbcat
 rmdformats
 rPraat
@@ -37,10 +46,11 @@ lmerTest
 carData
 car
 emmeans
+rsample
+ggpubr
 here
 knitr
 kableExtra
 grateful
 extrafont
 xtable
-ggeffects
